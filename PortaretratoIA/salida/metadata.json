@@ -1,0 +1,20 @@
+[
+  {
+    "nombre": "beautiful-mountains-and-lake-2mpi93nx9sq4cot9.jpeg",
+    "tipo": "foto",
+    "original": "entrada/beautiful-mountains-and-lake-2mpi93nx9sq4cot9.jpeg",
+    "descripcion_en": "a mountain range with a lake in the fore",
+    "descripcion_es": "una cordillera con un lago en la parte delantera",
+    "calidad": "salida/beautiful-mountains-and-lake-2mpi93nx9sq4cot9_calidad.png",
+    "anime": "salida/beautiful-mountains-and-lake-2mpi93nx9sq4cot9_anime.png"
+  },
+  {
+    "nombre": "blue-car-driving-through-scenic-mountain-road_1294860-131681.jpeg",
+    "tipo": "foto",
+    "original": "entrada/blue-car-driving-through-scenic-mountain-road_1294860-131681.jpeg",
+    "descripcion_en": "the 2021 hyundai sonata is driving on a mountain road",
+    "descripcion_es": "la sonata hyundai 2021 está conduciendo en un camino de montaña",
+    "calidad": "salida/blue-car-driving-through-scenic-mountain-road_1294860-131681_calidad.png",
+    "anime": "salida/blue-car-driving-through-scenic-mountain-road_1294860-131681_anime.png"
+  }
+]
